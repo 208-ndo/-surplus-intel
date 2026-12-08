@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:53:14+00:00",
+  "generated_at": "2026-12-08T22:41:33+00:00",
   "source": "Georgia surplus funds public records",
   "counties": [
     "Clayton GA",
@@ -57,7 +57,7 @@
         "days_remaining": 363,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -151,7 +151,7 @@
         "days_remaining": 1006,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -255,7 +255,7 @@
         "days_remaining": 575,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -348,7 +348,7 @@
         "days_remaining": -400,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -447,7 +447,7 @@
         "days_remaining": 637,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -541,7 +541,7 @@
         "days_remaining": 881,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -635,7 +635,7 @@
         "days_remaining": 328,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -729,7 +729,7 @@
         "days_remaining": 363,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -823,7 +823,7 @@
         "days_remaining": 328,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -929,7 +929,7 @@
         "days_remaining": 1245,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -1034,7 +1034,7 @@
         "days_remaining": 363,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -1127,7 +1127,7 @@
         "days_remaining": 1063,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -1220,7 +1220,7 @@
         "days_remaining": -400,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -1320,7 +1320,7 @@
         "days_remaining": 181,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -1414,7 +1414,7 @@
         "days_remaining": 881,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -1508,7 +1508,7 @@
         "days_remaining": 272,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -1603,7 +1603,7 @@
         "days_remaining": 272,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -1710,7 +1710,7 @@
         "days_remaining": 637,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -1817,7 +1817,7 @@
         "days_remaining": 209,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -1922,7 +1922,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -2015,7 +2015,7 @@
         "days_remaining": 1245,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -2108,7 +2108,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -2200,7 +2200,7 @@
         "days_remaining": 1728,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -2304,7 +2304,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -2409,7 +2409,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -2514,7 +2514,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -2619,7 +2619,7 @@
         "days_remaining": 546,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -2712,7 +2712,7 @@
         "days_remaining": 1063,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -2805,7 +2805,7 @@
         "days_remaining": -428,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -2904,7 +2904,7 @@
         "days_remaining": -400,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -3003,7 +3003,7 @@
         "days_remaining": 181,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -3096,7 +3096,7 @@
         "days_remaining": 602,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -3189,7 +3189,7 @@
         "days_remaining": -92,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -3287,7 +3287,7 @@
         "days_remaining": 1728,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -3379,7 +3379,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -3471,7 +3471,7 @@
         "days_remaining": 1301,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -3563,7 +3563,7 @@
         "days_remaining": 1728,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -3655,7 +3655,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -3747,7 +3747,7 @@
         "days_remaining": 1336,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -3839,7 +3839,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -3932,7 +3932,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -4025,7 +4025,7 @@
         "days_remaining": 1245,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -4118,7 +4118,7 @@
         "days_remaining": 1245,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -4211,7 +4211,7 @@
         "days_remaining": 1455,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -4305,7 +4305,7 @@
         "days_remaining": 637,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -4399,7 +4399,7 @@
         "days_remaining": 511,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -4493,7 +4493,7 @@
         "days_remaining": 363,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -4587,7 +4587,7 @@
         "days_remaining": 328,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -4680,7 +4680,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -4785,7 +4785,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -4889,7 +4889,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -4981,7 +4981,7 @@
         "days_remaining": 1728,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -5073,7 +5073,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -5166,7 +5166,7 @@
         "days_remaining": 1245,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -5259,7 +5259,7 @@
         "days_remaining": 1455,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -5352,7 +5352,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -5445,7 +5445,7 @@
         "days_remaining": 1245,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -5538,7 +5538,7 @@
         "days_remaining": 511,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -5631,7 +5631,7 @@
         "days_remaining": -400,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -5730,7 +5730,7 @@
         "days_remaining": 455,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -5823,7 +5823,7 @@
         "days_remaining": -400,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -5922,7 +5922,7 @@
         "days_remaining": 272,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -6015,7 +6015,7 @@
         "days_remaining": 700,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -6108,7 +6108,7 @@
         "days_remaining": -463,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -6207,7 +6207,7 @@
         "days_remaining": 700,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -6300,7 +6300,7 @@
         "days_remaining": -1492,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -6399,7 +6399,7 @@
         "days_remaining": 426,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -6492,7 +6492,7 @@
         "days_remaining": 363,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -6585,7 +6585,7 @@
         "days_remaining": 700,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -6678,7 +6678,7 @@
         "days_remaining": -400,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -6777,7 +6777,7 @@
         "days_remaining": -372,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -6876,7 +6876,7 @@
         "days_remaining": -190,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -6975,7 +6975,7 @@
         "days_remaining": 1028,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -7068,7 +7068,7 @@
         "days_remaining": -854,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -7167,7 +7167,7 @@
         "days_remaining": -36,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -7266,7 +7266,7 @@
         "days_remaining": 1063,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -7359,7 +7359,7 @@
         "days_remaining": -309,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -7458,7 +7458,7 @@
         "days_remaining": 511,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -7551,7 +7551,7 @@
         "days_remaining": -309,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -7650,7 +7650,7 @@
         "days_remaining": -36,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -7749,7 +7749,7 @@
         "days_remaining": 637,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -7842,7 +7842,7 @@
         "days_remaining": 700,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -7935,7 +7935,7 @@
         "days_remaining": 328,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -8028,7 +8028,7 @@
         "days_remaining": -463,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -8127,7 +8127,7 @@
         "days_remaining": -36,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -8226,7 +8226,7 @@
         "days_remaining": 300,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -8319,7 +8319,7 @@
         "days_remaining": -372,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -8418,7 +8418,7 @@
         "days_remaining": 300,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -8511,7 +8511,7 @@
         "days_remaining": 328,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -8604,7 +8604,7 @@
         "days_remaining": 300,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -8697,7 +8697,7 @@
         "days_remaining": 272,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -8790,7 +8790,7 @@
         "days_remaining": 665,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -8883,7 +8883,7 @@
         "days_remaining": 146,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -8976,7 +8976,7 @@
         "days_remaining": 272,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -9069,7 +9069,7 @@
         "days_remaining": 1364,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -9163,7 +9163,7 @@
         "days_remaining": 1364,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -9256,7 +9256,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -9348,7 +9348,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -9440,7 +9440,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -9532,7 +9532,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -9625,7 +9625,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -9729,7 +9729,7 @@
         "days_remaining": 1728,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -9822,7 +9822,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -9915,7 +9915,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -10008,7 +10008,7 @@
         "days_remaining": 1364,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -10102,7 +10102,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -10195,7 +10195,7 @@
         "days_remaining": 1455,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -10288,7 +10288,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -10381,7 +10381,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -10474,7 +10474,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -10567,7 +10567,7 @@
         "days_remaining": 1455,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -10660,7 +10660,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -10753,7 +10753,7 @@
         "days_remaining": 1455,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -10846,7 +10846,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -10939,7 +10939,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -11032,7 +11032,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -11125,7 +11125,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -11218,7 +11218,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -11311,7 +11311,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -11404,7 +11404,7 @@
         "days_remaining": 1455,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -11497,7 +11497,7 @@
         "days_remaining": 1455,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -11590,7 +11590,7 @@
         "days_remaining": 1245,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -11683,7 +11683,7 @@
         "days_remaining": 1455,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -11776,7 +11776,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -11869,7 +11869,7 @@
         "days_remaining": 1455,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -11960,7 +11960,7 @@
         "days_remaining": 1728,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -12052,7 +12052,7 @@
         "days_remaining": 1336,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -12145,7 +12145,7 @@
         "days_remaining": 1728,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -12238,7 +12238,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -12331,7 +12331,7 @@
         "days_remaining": 881,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -12425,7 +12425,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -12519,7 +12519,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -12612,7 +12612,7 @@
         "days_remaining": 1364,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -12704,7 +12704,7 @@
         "days_remaining": 1455,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -12796,7 +12796,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -12888,7 +12888,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -12980,7 +12980,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -13083,7 +13083,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -13175,7 +13175,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -13267,7 +13267,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -13359,7 +13359,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -13451,7 +13451,7 @@
         "days_remaining": 1182,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -13543,7 +13543,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -13635,7 +13635,7 @@
         "days_remaining": 1245,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -13727,7 +13727,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -13819,7 +13819,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -13911,7 +13911,7 @@
         "days_remaining": 1245,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -14003,7 +14003,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -14095,7 +14095,7 @@
         "days_remaining": 1399,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -14187,7 +14187,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -14279,7 +14279,7 @@
         "days_remaining": 1182,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -14371,7 +14371,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -14463,7 +14463,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -14555,7 +14555,7 @@
         "days_remaining": 1245,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -14647,7 +14647,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -14739,7 +14739,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -14831,7 +14831,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -14923,7 +14923,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -15015,7 +15015,7 @@
         "days_remaining": 1182,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -15107,7 +15107,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -15199,7 +15199,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -15291,7 +15291,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -15383,7 +15383,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -15475,7 +15475,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -15567,7 +15567,7 @@
         "days_remaining": 1182,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -15659,7 +15659,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -15751,7 +15751,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -15843,7 +15843,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -15935,7 +15935,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -16027,7 +16027,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -16119,7 +16119,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -16211,7 +16211,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -16303,7 +16303,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -16395,7 +16395,7 @@
         "days_remaining": 1672,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -16487,7 +16487,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -16579,7 +16579,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -16671,7 +16671,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -16763,7 +16763,7 @@
         "days_remaining": 1245,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -16855,7 +16855,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -16947,7 +16947,7 @@
         "days_remaining": 1154,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -17041,7 +17041,7 @@
         "days_remaining": 575,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -17133,7 +17133,7 @@
         "days_remaining": 1518,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -17224,7 +17224,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -17315,7 +17315,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -17406,7 +17406,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -17497,7 +17497,7 @@
         "days_remaining": 1609,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -17588,7 +17588,7 @@
         "days_remaining": 1609,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -17679,7 +17679,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -17771,7 +17771,7 @@
         "days_remaining": -36,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -17870,7 +17870,7 @@
         "days_remaining": 272,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -17963,7 +17963,7 @@
         "days_remaining": -372,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -18062,7 +18062,7 @@
         "days_remaining": -92,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -18161,7 +18161,7 @@
         "days_remaining": -190,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -18260,7 +18260,7 @@
         "days_remaining": -64,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -18359,7 +18359,7 @@
         "days_remaining": 300,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -18452,7 +18452,7 @@
         "days_remaining": -400,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -18551,7 +18551,7 @@
         "days_remaining": 700,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -18644,7 +18644,7 @@
         "days_remaining": 300,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -18737,7 +18737,7 @@
         "days_remaining": -889,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -18836,7 +18836,7 @@
         "days_remaining": -400,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -18935,7 +18935,7 @@
         "days_remaining": 300,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -19028,7 +19028,7 @@
         "days_remaining": -400,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -19128,7 +19128,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -19221,7 +19221,7 @@
         "days_remaining": -400,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -19320,7 +19320,7 @@
         "days_remaining": 300,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -19414,7 +19414,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -19507,7 +19507,7 @@
         "days_remaining": -889,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -19606,7 +19606,7 @@
         "days_remaining": -889,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -19705,7 +19705,7 @@
         "days_remaining": -889,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -19804,7 +19804,7 @@
         "days_remaining": -372,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -19903,7 +19903,7 @@
         "days_remaining": 209,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -19996,7 +19996,7 @@
         "days_remaining": -400,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -20095,7 +20095,7 @@
         "days_remaining": -92,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -20194,7 +20194,7 @@
         "days_remaining": -889,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -20293,7 +20293,7 @@
         "days_remaining": 300,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -20387,7 +20387,7 @@
         "days_remaining": 1210,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -20480,7 +20480,7 @@
         "days_remaining": 700,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -20573,7 +20573,7 @@
         "days_remaining": 328,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -20666,7 +20666,7 @@
         "days_remaining": 328,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -20759,7 +20759,7 @@
         "days_remaining": -372,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -20858,7 +20858,7 @@
         "days_remaining": 181,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -20950,7 +20950,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -21043,7 +21043,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -21136,7 +21136,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -21229,7 +21229,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -21322,7 +21322,7 @@
         "days_remaining": 1245,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -21415,7 +21415,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -21508,7 +21508,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -21601,7 +21601,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -21694,7 +21694,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -21787,7 +21787,7 @@
         "days_remaining": 1273,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -21880,7 +21880,7 @@
         "days_remaining": 1427,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -21973,7 +21973,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -22066,7 +22066,7 @@
         "days_remaining": 1672,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -22159,7 +22159,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -22252,7 +22252,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -22345,7 +22345,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -22438,7 +22438,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -22531,7 +22531,7 @@
         "days_remaining": 1609,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -22624,7 +22624,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -22717,7 +22717,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -22809,7 +22809,7 @@
         "days_remaining": 1609,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -22901,7 +22901,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -22993,7 +22993,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -23085,7 +23085,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -23177,7 +23177,7 @@
         "days_remaining": 1581,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -23269,7 +23269,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -23361,7 +23361,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -23453,7 +23453,7 @@
         "days_remaining": 1672,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -23545,7 +23545,7 @@
         "days_remaining": 1763,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -23637,7 +23637,7 @@
         "days_remaining": 1672,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -23729,7 +23729,7 @@
         "days_remaining": 1672,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -23821,7 +23821,7 @@
         "days_remaining": 1518,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -23913,7 +23913,7 @@
         "days_remaining": 1672,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -24005,7 +24005,7 @@
         "days_remaining": 1672,
         "removed_last_run": false,
         "removed_note": "",
-        "enriched_at": "2026-12-08T00:53:14+00:00",
+        "enriched_at": "2026-12-08T22:41:33+00:00",
         "checks_run": [
           "diff",
           "deadline",
@@ -24054,17 +24054,17 @@
       "tags": []
     }
   ],
-  "enriched_at": "2026-12-08T00:53:14+00:00",
+  "enriched_at": "2026-12-08T22:41:33+00:00",
   "removed_leads_count": 0,
   "enrichment_meta": {
-    "enriched_at": "2026-12-08T00:53:14+00:00",
+    "enriched_at": "2026-12-08T22:41:33+00:00",
     "removed_leads_count": 0,
     "batch_deceased_check": false,
     "serp_obituary_check": false,
     "network_score_minimum": 60,
     "digest_path": "data/daily_digest.json",
     "digest": {
-      "generated_at": "2026-12-08T00:53:14+00:00",
+      "generated_at": "2026-12-08T22:41:33+00:00",
       "lead_count": 255,
       "urgent_count": 38,
       "critical_count": 38,
