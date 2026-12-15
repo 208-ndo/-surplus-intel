@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T02:45:23+00:00",
-  "lead_count": 255,
-  "urgent_count": 38,
-  "critical_count": 38,
-  "removed_leads_count": 0,
-  "total_surplus_amount": 6894082.77,
-  "total_potential_fee_30pct": 2068224.83,
-  "summary": "255 active surplus leads. 38 urgent, 38 critical, 0 removed since previous run.",
+  "generated_at": "2026-12-15T09:00:10+00:00",
+  "lead_count": 240,
+  "urgent_count": 10,
+  "critical_count": 10,
+  "removed_leads_count": 39,
+  "total_surplus_amount": 7522771.2,
+  "total_potential_fee_30pct": 2256831.36,
+  "summary": "240 active surplus leads. 10 urgent, 10 critical, 39 removed since previous run.",
   "top_leads": [
     {
       "owner_name": "Elizabeth Bizunch",
@@ -14,7 +14,7 @@
       "surplus_amount": 157583.17,
       "your_cut_30pct": 47274.95,
       "score": 100,
-      "days_remaining": 357,
+      "days_remaining": 356,
       "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
     },
     {
@@ -23,7 +23,7 @@
       "surplus_amount": 117602.94,
       "your_cut_30pct": 35280.88,
       "score": 100,
-      "days_remaining": -406,
+      "days_remaining": -407,
       "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
     },
     {
@@ -32,43 +32,7 @@
       "surplus_amount": 104815.97,
       "your_cut_30pct": 31444.79,
       "score": 100,
-      "days_remaining": 1000,
-      "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
-    },
-    {
-      "owner_name": "Ohare Sean Thomas",
-      "county": "Clayton GA",
-      "surplus_amount": 58120.83,
-      "your_cut_30pct": 17436.25,
-      "score": 100,
-      "days_remaining": -406,
-      "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
-    },
-    {
-      "owner_name": "Dyson Propertiez",
-      "county": "Clayton GA",
-      "surplus_amount": 40901.68,
-      "your_cut_30pct": 12270.5,
-      "score": 100,
-      "days_remaining": -434,
-      "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
-    },
-    {
-      "owner_name": "Thomason Stephenn Mitlton",
-      "county": "Clayton GA",
-      "surplus_amount": 40477.33,
-      "your_cut_30pct": 12143.2,
-      "score": 100,
-      "days_remaining": -406,
-      "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
-    },
-    {
-      "owner_name": "Carlos Medina B07",
-      "county": "Clayton GA",
-      "surplus_amount": 20206.39,
-      "your_cut_30pct": 6061.92,
-      "score": 100,
-      "days_remaining": -98,
+      "days_remaining": 999,
       "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
     },
     {
@@ -77,16 +41,7 @@
       "surplus_amount": 12490.63,
       "your_cut_30pct": 3747.19,
       "score": 100,
-      "days_remaining": -42,
-      "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
-    },
-    {
-      "owner_name": "Ahmed Syed Masood L04",
-      "county": "Clayton GA",
-      "surplus_amount": 11925.16,
-      "your_cut_30pct": 3577.55,
-      "score": 100,
-      "days_remaining": -406,
+      "days_remaining": -43,
       "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
     },
     {
@@ -95,7 +50,52 @@
       "surplus_amount": 11612.08,
       "your_cut_30pct": 3483.62,
       "score": 100,
-      "days_remaining": -406,
+      "days_remaining": -407,
+      "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
+    },
+    {
+      "owner_name": "Dyer Courtney T",
+      "county": "Clayton GA",
+      "surplus_amount": 8410.73,
+      "your_cut_30pct": 2523.22,
+      "score": 100,
+      "days_remaining": -470,
+      "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
+    },
+    {
+      "owner_name": "First Apostolic Church Inc",
+      "county": "Clayton GA",
+      "surplus_amount": 5269.58,
+      "your_cut_30pct": 1580.87,
+      "score": 100,
+      "days_remaining": -99,
+      "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
+    },
+    {
+      "owner_name": "Nguyen Vi",
+      "county": "Clayton GA",
+      "surplus_amount": 3410.36,
+      "your_cut_30pct": 1023.11,
+      "score": 100,
+      "days_remaining": -43,
+      "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
+    },
+    {
+      "owner_name": "C&S Realty Solutions Llc",
+      "county": "Clayton GA",
+      "surplus_amount": 3107.06,
+      "your_cut_30pct": 932.12,
+      "score": 100,
+      "days_remaining": -71,
+      "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
+    },
+    {
+      "owner_name": "Wright Andre",
+      "county": "Clayton GA",
+      "surplus_amount": 1522.09,
+      "your_cut_30pct": 456.63,
+      "score": 100,
+      "days_remaining": -43,
       "recommended_next_step": "Call county to verify balance, deadline, and whether a claim has been filed."
     }
   ]
