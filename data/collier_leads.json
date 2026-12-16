@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T05:37:17+00:00",
+  "generated_at": "2026-12-16T20:48:42+00:00",
   "source": "https://app.collierclerk.com/LFOfficialRecords/edoc/6476/Tax%20Deed%20Sales%20Excess%20Proceeds%20List.pdf?dbid=0&repo=OFFICIALRECORDSPROD",
   "source_page": "https://www.collierclerk.com/tax-deed-sales/tax-deed-surplus/",
   "state": "FL",
@@ -71,7 +71,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -146,7 +146,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -223,7 +223,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -298,7 +298,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -373,7 +373,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -448,7 +448,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -523,7 +523,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -598,7 +598,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -673,7 +673,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -748,7 +748,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -823,7 +823,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -898,7 +898,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -973,7 +973,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -1048,7 +1048,7 @@
         "Expired - not actionable"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -1131,7 +1131,7 @@
         "Estate/heir lead"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -1218,7 +1218,7 @@
         "Entity owner penalty"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -1302,7 +1302,7 @@
         "Entity owner penalty"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -1325,7 +1325,7 @@
         "urgent_note": "41 days until Collier 120-day deadline."
       },
       "packet_path": "packets/collier/telch_nominee_trust_193563_22324800003.pdf",
-      "packet_generated_at": "2026-12-16T05:37:19+00:00"
+      "packet_generated_at": "2026-12-16T20:48:43+00:00"
     },
     {
       "source": "collier_tax_deed_excess_proceeds_pdf",
@@ -1390,7 +1390,7 @@
         "Individual owner"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -1413,7 +1413,7 @@
         "urgent_note": "185 days until Collier 120-day deadline."
       },
       "packet_path": "packets/collier/maira_a_campos_and_ismael_cid_trujillo_93114_81320760007.pdf",
-      "packet_generated_at": "2026-12-16T05:37:19+00:00"
+      "packet_generated_at": "2026-12-16T20:48:43+00:00"
     },
     {
       "source": "collier_tax_deed_excess_proceeds_pdf",
@@ -1475,7 +1475,7 @@
         "Individual owner"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -1558,7 +1558,7 @@
         "Individual owner"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -1641,7 +1641,7 @@
         "Individual owner"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -1724,7 +1724,7 @@
         "Individual owner"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -1807,7 +1807,7 @@
         "Individual owner"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -1890,7 +1890,7 @@
         "Individual owner"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -1973,7 +1973,7 @@
         "Individual owner"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -2056,7 +2056,7 @@
         "Individual owner"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -2139,7 +2139,7 @@
         "Individual owner"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -2222,7 +2222,7 @@
         "Individual owner"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -2305,7 +2305,7 @@
         "Individual owner"
       ],
       "enrichment": {
-        "enriched_at": "2026-12-16T05:37:19+00:00",
+        "enriched_at": "2026-12-16T20:48:43+00:00",
         "checks_run": [
           "collier_deadline",
           "collier_skip_trace_links",
@@ -2333,7 +2333,7 @@
   "pdf_as_of_age_days": 6,
   "pdf_freshness_warning": "",
   "migration_meta": {
-    "migrated_at": "2026-12-16T05:37:19+00:00",
+    "migrated_at": "2026-12-16T20:48:43+00:00",
     "processed": 29,
     "failed": 0,
     "fixes": [
@@ -2342,11 +2342,11 @@
     ]
   },
   "enrichment_meta": {
-    "generated_at": "2026-12-16T05:37:19+00:00",
+    "generated_at": "2026-12-16T20:48:43+00:00",
     "enriched": 29
   },
   "packet_meta": {
-    "generated_at": "2026-12-16T05:37:19+00:00",
+    "generated_at": "2026-12-16T20:48:43+00:00",
     "min_score": 50,
     "generated": 2,
     "failed": 0,
